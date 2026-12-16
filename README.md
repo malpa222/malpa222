@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi 👋
+
+My projects:
+
+ - **signified.net** - my [blog](https://signified.net)
+ - **qLink** - architectural memory for AI agents
+ 
 
 <!--
 **malpa222/malpa222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
